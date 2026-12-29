@@ -49,3 +49,4 @@ node mcp-server.mjs
 MIT License — see [LICENSE](./LICENSE).
 
 - **Telegraph Technical Reference (DE)**: https://telegra.ph/DACH-Fax-Preflight-Sonderrufnummern-204x196-DPI--BGH-Sendebericht-12-29
+- **Mataroa Engineering Post (DE, Dofollow)**: https://einzelfaxde.mataroa.blog/blog/dach-online-fax-architektur-sonderrufnummern-schutz-204x196-dpi-bgh-sendebericht/
