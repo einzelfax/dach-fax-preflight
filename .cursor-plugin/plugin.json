@@ -1,0 +1,9 @@
+{
+  "name": "dach-fax-preflight",
+  "version": "0.1.0",
+  "description": "DACH (+49/+43/+41) landline & Sonderrufnummern fax validator, ITU-T Group 3 204x196 DPI DIN A4 preflight, and BGH Sendebericht checklist for EinzelFax.",
+  "author": { "name": "EinzelFax", "email": "support@einzelfax.com", "url": "https://einzelfax.com/" },
+  "homepage": "https://einzelfax.com/",
+  "repository": "https://github.com/einzelfax/dach-fax-preflight",
+  "license": "MIT"
+}

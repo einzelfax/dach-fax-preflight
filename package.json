@@ -1,0 +1,27 @@
+{
+  "name": "@einzelfax/dach-fax-preflight",
+  "version": "0.1.0",
+  "description": "Zero-dependency DACH (+49/+43/+41) Festnetz & Sonderrufnummern fax validator, ITU-T Group 3 204x196 DPI DIN A4 calculator, and BGH Sendebericht checklist (Node CLI + MCP server + Go 1.22 library) for EinzelFax.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dach-fax-preflight": "./bin/cli.mjs",
+    "dach-fax-preflight-mcp": "./mcp-server.mjs"
+  },
+  "homepage": "https://einzelfax.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/einzelfax/dach-fax-preflight.git"
+  },
+  "keywords": [
+    "fax",
+    "online-fax-senden",
+    "dach",
+    "festnetz",
+    "sonderrufnummern",
+    "sendebericht",
+    "itu-t-group-3",
+    "mcp",
+    "mcp-server"
+  ]
+}

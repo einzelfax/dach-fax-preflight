@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DACH Fax Preflight: Festnetz-Prüfung, 204×196 DPI &amp; Sendebericht | EinzelFax</title>
+  <meta name="description" content="Open-Source-Bibliothek (Go 1.22, Node CLI &amp; MCP) für deutsche, österreichische und schweizerische Faxnummern (+49/+43/+41), Sonderrufnummern-Schutz, ITU-T Group 3 und BGH-Sendebericht." />
+  <style>
+    :root{--signal:#F5C400;--ink:#111315;--bg:#F9FAFB;--surface:#FFFFFF;--muted:#454C54;--line:#CFD5DC}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    .topbar{background:var(--signal);border-bottom:2px solid var(--ink);padding:16px 24px}
+    .topbar-in{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.02em}
+    .brand svg{width:26px;height:26px;display:block}
+    .pill{background:var(--ink);color:#fff;padding:8px 16px;text-decoration:none;font-weight:600;font-size:14px;border-radius:2px}
+    .wrap{max-width:960px;margin:0 auto;padding:40px 24px 64px}
+    h1{font-size:34px;line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
+    .lead{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:70ch}
+    .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}
+    .panel{background:var(--surface);border:1.5px solid var(--ink);padding:22px;border-radius:2px}
+    .panel h2{margin:0 0 12px;font-size:18px;letter-spacing:-.01em}
+    .panel ul{margin:0;padding-left:18px}
+    .panel li{margin:7px 0}
+    .panel a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+    pre{background:#111315;color:#F9FAFB;padding:14px 16px;overflow-x:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;border-radius:2px;margin:14px 0 0}
+    .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:16px}
+    .foot a{color:var(--ink)}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="https://einzelfax.com/">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M8 2H19L25 8V13H8V2Z" fill="currentColor"/>
+          <path d="M3 17H29V22H3V17Z" fill="currentColor"/>
+          <path d="M8 26H24V30H8V26Z" fill="currentColor"/>
+        </svg>
+        <span>EinzelFax · DACH Fax Preflight</span>
+      </a>
+      <a class="pill" href="https://einzelfax.com/">Online Fax senden →</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>DACH Fax Preflight: Festnetz-Validierung, 204×196 DPI &amp; BGH-Sendebericht</h1>
+    <p class="lead">Abhängigkeitsfreie Open-Source-Referenzbibliothek (Go 1.22, Node CLI &amp; stdio MCP) für den rechtssicheren Online-Faxversand nach Deutschland (+49), Österreich (+43) und in die Schweiz (+41) — entwickelt begleitend zu <a href="https://einzelfax.com/">EinzelFax</a>.</p>
+    <div class="grid">
+      <section class="panel">
+        <h2>Technische Schwerpunkte</h2>
+        <ul>
+          <li><strong>Sonderrufnummern-Schutz (+49 / +43 / +41):</strong> Erkennt deutsche, österreichische und schweizerische Ortsnetze und blockiert teure Sonder-, Mobilfunk- und Notrufnummern (<code>0180</code>, <code>0900</code>, <code>0137</code>, <code>0190</code>, <code>032</code>, <code>0700</code>, <code>0810</code>, <code>0901</code>) bereits vor dem Versand.</li>
+          <li><strong>ITU-T Group 3 Feinmodus (204×196 DPI):</strong> Rechnet DIN-A4-Seiten in das exakte 1-Bit-Raster (<code>1728 × 2292 px</code>) um und kalkuliert Übertragungsdauer sowie einmalige Euro-Pakete ohne Abo.</li>
+          <li><strong>Qualifizierter Sendebericht (BGH):</strong> Strukturierte Checkliste nach <em>BGH IX ZR 148/10</em> &amp; <em>IV ZR 163/13</em> (OK-Vermerk, Miniaturvorschau Seite 1, Zeitstempel, DSGVO-Löschung via <code>store_media=false</code>).</li>
+        </ul>
+        <pre><code>go get github.com/einzelfax/dach-fax-preflight@v0.1.0
+node bin/cli.mjs check "+49 30 901820"
+node bin/cli.mjs budget 3</code></pre>
+      </section>
+      <aside class="panel">
+        <h2>Direkte Praxis-Leitfäden</h2>
+        <ul>
+          <li><a href="https://einzelfax.com/">EinzelFax — Online Fax senden ohne Anmeldung</a></li>
+          <li><a href="https://einzelfax.com/kuendigung-per-fax">Vertrag rechtssicher per Fax kündigen</a></li>
+          <li><a href="https://einzelfax.com/fax-an-krankenkasse">Fax an Krankenkasse (TK, AOK, Barmer, DAK)</a></li>
+          <li><a href="https://einzelfax.com/fax-nach-oesterreich">Fax nach Österreich (+43) &amp; Schweiz (+41)</a></li>
+          <li><a href="https://einzelfax.com/sendebericht-erklart">Qualifizierter Sendebericht &amp; BGH-Urteile</a></li>
+          <li><a href="https://einzelfax.com/preise">Einmalige Euro-Pakete ohne Abo (ab 2,99 €)</a></li>
+          <li><a href="https://github.com/einzelfax/dach-fax-preflight">Quellcode auf GitHub (MIT)</a></li>
+        </ul>
+      </aside>
+    </div>
+    <footer class="foot">
+      <span>MIT-Lizenz · EinzelFax</span>
+      <a href="https://einzelfax.com/impressum">Impressum</a>
+      <a href="https://einzelfax.com/privacy">Datenschutz (DSGVO)</a>
+      <a href="https://einzelfax.com/contact">Kontakt</a>
+    </footer>
+  </main>
+</body>
+</html>
