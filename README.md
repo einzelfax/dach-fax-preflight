@@ -47,3 +47,5 @@ node mcp-server.mjs
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
+
+- **Telegraph Technical Reference (DE)**: https://telegra.ph/DACH-Fax-Preflight-Sonderrufnummern-204x196-DPI--BGH-Sendebericht-12-29
