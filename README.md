@@ -50,3 +50,10 @@ MIT License — see [LICENSE](./LICENSE).
 
 - **Telegraph Technical Reference (DE)**: https://telegra.ph/DACH-Fax-Preflight-Sonderrufnummern-204x196-DPI--BGH-Sendebericht-12-29
 - **Mataroa Engineering Post (DE, Dofollow)**: https://einzelfaxde.mataroa.blog/blog/dach-online-fax-architektur-sonderrufnummern-schutz-204x196-dpi-bgh-sendebericht/
+
+## Dokumentation & Spiegel (Live Mirrors)
+
+- **Read the Docs (DE)**: https://dach-fax-preflight.readthedocs.io/de/latest/
+- **Technik-Notizen (Blogger)**: https://einzelfax-notes.blogspot.com/2026/12/qualifizierter-sendebericht-0180.html
+- **Glama MCP Verzeichnis**: https://glama.ai/mcp/servers/einzelfax/dach-fax-preflight
+- **WebsiteLaunches Profil**: https://websitelaunches.com/site/einzelfax.com
