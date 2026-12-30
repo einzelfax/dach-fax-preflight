@@ -1,0 +1,11 @@
+site_name: DACH Fax Preflight Dokumentation
+site_description: Offene Spezifikation für deutsche (+49), österreichische (+43) und schweizerische (+41) Faxnummern, ITU-T Group 3 204×196 DPI und BGH-Sendebericht.
+site_url: https://dach-fax-preflight.readthedocs.io/en/latest/
+repo_url: https://github.com/einzelfax/dach-fax-preflight
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Übersicht: index.md
+  - DACH Sonderrufnummern & Vorwahlen: sonderrufnummern.md
+  - BGH Sendebericht & DSGVO: sendebericht-dsgvo.md
